@@ -1,0 +1,25 @@
+.about{
+    display:flex;
+  
+    justify-content:space-between;
+  
+    align-items:center;
+  
+    padding:100px 60px;
+  
+    background:#0d0d0d;
+  }
+  
+  .about h1{
+    font-size:70px;
+  
+    width:70%;
+  }
+  
+  .about p{
+    width:350px;
+  
+    color:gray;
+  
+    font-size:20px;
+  }

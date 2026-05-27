@@ -1,0 +1,51 @@
+.hero{
+  height:100vh;
+  width:100%;
+  padding-top: 50px;
+  background:black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  position:relative;
+  overflow:hidden;
+}
+
+.hero h1{
+  font-size:8vw;
+  line-height:0.95;
+  text-align:center;
+  text-transform:lowercase;
+  font-weight:700;
+  letter-spacing:-5px;
+  z-index:2;
+}
+
+.hero p{
+  margin-top:30px;
+  color:#999;
+  font-size:20px;
+  z-index:2;
+}
+
+.hero button{
+  margin-top:40px;
+  padding:18px 45px;
+  border:1px solid rgb(155, 155, 155);
+  
+  background:transparent;
+  color:white;
+  font-size:18px;
+  cursor:pointer;
+  transition:0.4s;
+  z-index:2;
+}
+
+.gradient{
+  position:absolute;
+  width:700px;
+  height:700px;
+  background:radial-gradient(circle, #302f31 0%, transparent 70%);
+  filter:blur(120px);
+  opacity:0.5;
+}
